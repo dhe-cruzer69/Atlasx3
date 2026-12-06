@@ -1,4 +1,4 @@
-# x4-research
+# Atlasx3
 
 **Evidence-first research agent**
 
